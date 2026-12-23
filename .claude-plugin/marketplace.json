@@ -1,0 +1,12 @@
+{
+  "name": "cpd-mbot",
+  "description": "Unofficial tools for filing MBOT CPD hours.",
+  "owner": { "name": "officialdad" },
+  "plugins": [
+    {
+      "name": "cpd-mbot",
+      "source": "./",
+      "description": "File MBOT CPD activities with proof through Claude in Chrome. Unofficial."
+    }
+  ]
+}

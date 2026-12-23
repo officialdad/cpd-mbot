@@ -1,0 +1,17 @@
+# Private data: proof documents, ledger, downloaded guideline
+activities/
+cpd.json
+docs/
+original/
+
+# Local agent config
+.claude/
+
+# Secrets and browser state
+.env*
+.playwright/
+playwright/.auth/
+*storageState*.json
+browser-profile/
+
+__pycache__/

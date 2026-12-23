@@ -1,0 +1,138 @@
+{
+ "_source": "MBOT CPD Guideline v3.1 (16 July 2024), Appendix 1. Check the current guideline and the live form.",
+ "_general": "Hours round to the nearest half hour. Meals, breaks, Q&A and welcome speeches do not count. Ts needs 90 hours and Tc 60 over three years, with at least 3 activities a year.",
+ "categories": {
+  "A1": {
+   "title": "Formal or informal education",
+   "cap": {
+    "Ts": 30,
+    "Tc": 20
+   },
+   "format_id": "14",
+   "hours_rule": "informal: actual contact hours. Formal study: 2 per semester part time and full time, 12 after completion",
+   "usual_hours": null,
+   "note": "The cap applies to informal education. Formal study has its own limit."
+  },
+  "A2": {
+   "title": "Conference and seminar",
+   "cap": 12,
+   "format_id": "3",
+   "hours_rule": "3 half day, 6 full day",
+   "usual_hours": [
+    3,
+    6,
+    9,
+    12
+   ]
+  },
+  "A3": {
+   "title": "Fellowship, attachment or study tour",
+   "cap": 8,
+   "format_id": null,
+   "hours_rule": "actual contact hours",
+   "usual_hours": null
+  },
+  "A4": {
+   "title": "Committee or project member",
+   "cap": 12,
+   "format_id": null,
+   "hours_rule": "4 full day, 6 more than one day",
+   "usual_hours": [
+    4,
+    6
+   ]
+  },
+  "A5": {
+   "title": "Technical meeting",
+   "cap": 10,
+   "format_id": null,
+   "hours_rule": "2 per meeting. Routine work meetings do not count",
+   "usual_hours": [
+    2
+   ]
+  },
+  "A6": {
+   "title": "Paper presentation",
+   "cap": 10,
+   "format_id": "22",
+   "hours_rule": "5 per activity",
+   "usual_hours": [
+    5
+   ]
+  },
+  "A7": {
+   "title": "Publication",
+   "cap": 10,
+   "format_id": null,
+   "hours_rule": "indexed journal 10 author, 5 co-author. Non-indexed 2 or 1. Book 10, chapter 5, technical report 5, bulletin 2",
+   "usual_hours": null,
+   "note": "Non-indexed papers cap at 2."
+  },
+  "A8": {
+   "title": "MBOT assessor",
+   "cap": 10,
+   "format_id": null,
+   "hours_rule": "professional assessor 4 or 2, accreditation 8 or 5",
+   "usual_hours": [
+    2,
+    4,
+    5,
+    8
+   ],
+   "note": "Accreditation panels cap at 15."
+  },
+  "B1": {
+   "title": "Technology development contribution",
+   "cap": 15,
+   "format_id": null,
+   "hours_rule": "5 or 8 by appointment type",
+   "usual_hours": [
+    5,
+    8
+   ]
+  },
+  "B2": {
+   "title": "Online learning",
+   "cap": 10,
+   "format_id": "2",
+   "hours_rule": "1 for one hour, 2 for 2-4 hours, 4 for a full day, up to 10 for more",
+   "usual_hours": null
+  },
+  "B3": {
+   "title": "Mentoring and lecturing",
+   "cap": 10,
+   "format_id": "8",
+   "hours_rule": "5 per activity: appointed mentor, coach, judge, part-time lecturer or consultant. Cap is per year",
+   "usual_hours": [
+    5
+   ]
+  },
+  "D1": {
+   "title": "Hands-on, special project and R&D",
+   "cap": 15,
+   "format_id": null,
+   "hours_rule": "8 per activity. Cap is per year",
+   "usual_hours": [
+    8
+   ]
+  },
+  "D2": {
+   "title": "CSR and voluntary work",
+   "cap": 5,
+   "format_id": null,
+   "hours_rule": "2 per activity",
+   "usual_hours": [
+    2
+   ]
+  },
+  "D3": {
+   "title": "Soft skills and professional conduct",
+   "cap": 5,
+   "format_id": null,
+   "hours_rule": "2 per course",
+   "usual_hours": [
+    2
+   ]
+  }
+ }
+}
