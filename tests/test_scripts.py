@@ -1,4 +1,5 @@
 import json
+import os
 import shutil
 import subprocess
 import sys
@@ -7,7 +8,7 @@ import time
 import unittest
 from pathlib import Path
 
-SCRIPTS = Path(__file__).resolve().parent.parent / "skills" / "mbot-cpd" / "scripts"
+SCRIPTS = Path(__file__).resolve().parent.parent / "skills" / "file-cpd-mbot" / "scripts"
 NODE = shutil.which("node")
 POPPLER = all(shutil.which(t) for t in ("pdftoppm", "pdfinfo"))
 try:
@@ -389,6 +390,15 @@ class RedactTest(unittest.TestCase):
         self.assertRegex(info, r"Pages:\s+1\b")
         self.assertNotIn("Secret Author", info)
         self.assertEqual(run("redact.py", "pages", source, target, "--pages", "3").returncode, 2)
+
+
+class ReadmeDemoTest(unittest.TestCase):
+    def test_replay_runs_against_the_current_script(self):
+        replay = Path(__file__).resolve().parent.parent / "demo" / "replay.py"
+        result = subprocess.run([sys.executable, "-I", "-B", str(replay)], capture_output=True,
+                                text=True, env={**os.environ, "DEMO_SPEED": "0"})
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertIn("Submit is permanent. 4 entries", result.stdout)
 
 
 if __name__ == "__main__":

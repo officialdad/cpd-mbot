@@ -8,7 +8,7 @@ A Claude Code plugin that files MBOT CPD (Continuing Professional Development) a
 
 ## Layout
 
-- `skills/mbot-cpd/`: the procedure and its scripts. Read `SKILL.md` before any CPD work.
+- `skills/file-cpd-mbot/`: the procedure and its scripts. Read `SKILL.md` before any CPD work.
 - `tests/`: tests for the scripts.
 - `.claude-plugin/`: plugin and marketplace manifests.
 - `activities/`, `docs/`: the user's private data. git ignores both.

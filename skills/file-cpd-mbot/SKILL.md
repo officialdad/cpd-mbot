@@ -1,5 +1,5 @@
 ---
-name: mbot-cpd
+name: file-cpd-mbot
 description: For MBOT (Malaysia Board of Technologists) Professional Technologists and Certified Technicians. Find proof of CPD activities of any category, enter them in the CPD portal as drafts, check them, report category totals, and submit them after approval. Use when the user asks to find, record, draft, check, summarise or submit CPD hours.
 ---
 
