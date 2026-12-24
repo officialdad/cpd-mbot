@@ -20,7 +20,7 @@ This is a scripted replay, not a live recording. All activities, names and ids a
 - [Claude in Chrome](https://code.claude.com/docs/en/chrome). The skill drives the portal through this extension, so other agents cannot run it.
 - An MBOT CPD portal account. You log in yourself. Claude never takes your password.
 - Python 3.9 or later.
-- Pillow and poppler-utils (`pdftoppm`), for the redaction scripts.
+- Pillow and poppler-utils (`pdftoppm`), for the redaction scripts. The scripts run as `python3 -I`, so check Pillow with `python3 -I -c "import PIL"`.
 - Optional: Gmail, Google Drive, and Google Calendar connectors, to find proof.
 
 ## Install
@@ -28,22 +28,11 @@ This is a scripted replay, not a live recording. All activities, names and ids a
 Paste this prompt into Claude Code:
 
 ```text
-Install the cpd-mbot Claude Code plugin and check its requirements.
-
-1. Run: claude plugin marketplace add officialdad/cpd-mbot
-2. Run: claude plugin install cpd-mbot@cpd-mbot
-3. Run `claude plugin list` and check that cpd-mbot@cpd-mbot is enabled.
-4. Check these requirements and report each one as OK or missing:
-   - `python3` is Python 3.9 or later
-   - Pillow: `python3 -I -c "import PIL"` succeeds (keep the `-I`)
-   - pdftoppm, from poppler-utils
-   - Claude in Chrome (https://code.claude.com/docs/en/chrome). If you cannot check it, tell me to run /chrome.
-5. Ask me before you install anything that is missing. Run its check from step 4 again after the install.
-6. Do not open the MBOT portal or ask for my password.
-7. Finish by telling me to run /reload-plugins, and that I need an MBOT CPD portal account.
-
-The Gmail, Google Drive, and Google Calendar connectors are optional.
+Install the cpd-mbot plugin from https://github.com/officialdad/cpd-mbot
+Then check its requirements in the README and tell me what is missing.
 ```
+
+An agent installs from the shell with `claude plugin marketplace add officialdad/cpd-mbot`, then `claude plugin install cpd-mbot@cpd-mbot`. Run `/reload-plugins` afterwards.
 
 Or type the commands yourself:
 
