@@ -6,6 +6,8 @@ A Claude Code plugin that helps a registered MBOT technologist file CPD (Continu
 
 > **Submission is permanent.** MBOT allows no change or delete after you submit an activity. Review every saved draft first.
 
+> **Help wanted.** The plugin runs only with Claude Code and Claude in Chrome today. Contributions for Codex and other agents are welcome: see [issue #3](https://github.com/officialdad/cpd-mbot/issues/3).
+
 ## Demo
 
 ![Terminal replay of a run: Claude asks before it searches, saves four drafts, shows the category totals, lists the exact entries, and submits after a yes.](assets/demo.gif)
@@ -22,6 +24,28 @@ This is a scripted replay, not a live recording. All activities, names and ids a
 - Optional: Gmail, Google Drive, and Google Calendar connectors, to find proof.
 
 ## Install
+
+Paste this prompt into Claude Code:
+
+```text
+Install the cpd-mbot Claude Code plugin and check its requirements.
+
+1. Run: claude plugin marketplace add officialdad/cpd-mbot
+2. Run: claude plugin install cpd-mbot@cpd-mbot
+3. Run `claude plugin list` and check that cpd-mbot@cpd-mbot is enabled.
+4. Check these requirements and report each one as OK or missing:
+   - Python 3.9 or later
+   - Pillow, importable by that Python
+   - pdftoppm, from poppler-utils
+   - Claude in Chrome (https://code.claude.com/docs/en/chrome). If you cannot check it, tell me to run /chrome.
+5. Ask me before you install anything that is missing.
+6. Do not open the MBOT portal or ask for my password.
+7. Finish by telling me to run /reload-plugins, and that I need an MBOT CPD portal account.
+
+The Gmail, Google Drive, and Google Calendar connectors are optional.
+```
+
+Or type the commands yourself:
 
 ```text
 /plugin marketplace add officialdad/cpd-mbot
