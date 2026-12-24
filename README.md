@@ -34,11 +34,11 @@ Install the cpd-mbot Claude Code plugin and check its requirements.
 2. Run: claude plugin install cpd-mbot@cpd-mbot
 3. Run `claude plugin list` and check that cpd-mbot@cpd-mbot is enabled.
 4. Check these requirements and report each one as OK or missing:
-   - Python 3.9 or later
-   - Pillow, importable by that Python
+   - `python3` is Python 3.9 or later
+   - Pillow: `python3 -I -c "import PIL"` succeeds (keep the `-I`)
    - pdftoppm, from poppler-utils
    - Claude in Chrome (https://code.claude.com/docs/en/chrome). If you cannot check it, tell me to run /chrome.
-5. Ask me before you install anything that is missing.
+5. Ask me before you install anything that is missing. Run its check from step 4 again after the install.
 6. Do not open the MBOT portal or ask for my password.
 7. Finish by telling me to run /reload-plugins, and that I need an MBOT CPD portal account.
 
