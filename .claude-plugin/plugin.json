@@ -2,8 +2,14 @@
   "name": "cpd-mbot",
   "version": "0.1.0",
   "description": "File MBOT CPD activities with proof through Claude in Chrome. Unofficial.",
-  "author": { "name": "officialdad" },
+  "author": {
+    "name": "officialdad"
+  },
   "repository": "https://github.com/officialdad/cpd-mbot",
   "license": "MIT",
-  "keywords": ["mbot", "cpd", "claude-in-chrome"]
+  "keywords": [
+    "mbot",
+    "cpd",
+    "claude-in-chrome"
+  ]
 }
